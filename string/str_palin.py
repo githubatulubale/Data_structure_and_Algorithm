@@ -1,5 +1,5 @@
 def string():
-    s = "I am from Pune! 3 and i am going to gova"
+    s = "I am from Pune! 3 and i am going to go"
     joint = '' 
     for i in s:
         if i.isalpha():
